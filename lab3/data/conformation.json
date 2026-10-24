@@ -1,0 +1,70 @@
+{
+  "probes": [
+    "Phe382_CZ__Lys271_CA",
+    "Phe382_CZ__Glu286_CA",
+    "Phe382_CZ__res315_CA",
+    "Asp381_CG__Lys271_NZ"
+  ],
+  "rows": [
+    {
+      "label": "эксперимент WT (2HYY)",
+      "file": "WT_protein.pdb",
+      "res381": "ASP",
+      "res382": "PHE",
+      "res383": "GLY",
+      "res315": "THR",
+      "Phe382_CZ__Lys271_CA": 10.94,
+      "Phe382_CZ__Glu286_CA": 13.97,
+      "Phe382_CZ__res315_CA": 10.21,
+      "Asp381_CG__Lys271_NZ": 7.67
+    },
+    {
+      "label": "эксперимент T315I (3QRJ)",
+      "file": "T315I_protein.pdb",
+      "res381": "ASP",
+      "res382": "PHE",
+      "res383": "GLY",
+      "res315": "ILE",
+      "Phe382_CZ__Lys271_CA": 8.99,
+      "Phe382_CZ__Glu286_CA": 13.08,
+      "Phe382_CZ__res315_CA": 9.18,
+      "Asp381_CG__Lys271_NZ": 7.76
+    },
+    {
+      "label": "модель WT (ESMFold v1 (api.esmatlas.com))",
+      "file": "ESMFold_ABL1_WT.pdb",
+      "res381": "ASP",
+      "res382": "PHE",
+      "res383": "GLY",
+      "res315": "THR",
+      "Phe382_CZ__Lys271_CA": 14.02,
+      "Phe382_CZ__Glu286_CA": 9.15,
+      "Phe382_CZ__res315_CA": 10.75,
+      "Asp381_CG__Lys271_NZ": 4.51
+    },
+    {
+      "label": "модель T315I (ESMFold v1 (api.esmatlas.com))",
+      "file": "ESMFold_ABL1_T315I.pdb",
+      "res381": "ASP",
+      "res382": "PHE",
+      "res383": "GLY",
+      "res315": "ILE",
+      "Phe382_CZ__Lys271_CA": 13.99,
+      "Phe382_CZ__Glu286_CA": 9.15,
+      "Phe382_CZ__res315_CA": 10.79,
+      "Asp381_CG__Lys271_NZ": 4.41
+    },
+    {
+      "label": "AlphaFold DB, киназный домен",
+      "file": "AlphaFoldDB_ABL1_WT_kinase_domain.pdb",
+      "res381": "ASP",
+      "res382": "PHE",
+      "res383": "GLY",
+      "res315": "THR",
+      "Phe382_CZ__Lys271_CA": 13.38,
+      "Phe382_CZ__Glu286_CA": 9.62,
+      "Phe382_CZ__res315_CA": 10.36,
+      "Asp381_CG__Lys271_NZ": 3.92
+    }
+  ]
+}

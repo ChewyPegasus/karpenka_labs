@@ -1,0 +1,44 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}О чём эта работа и как она связана с предыдущими}{3}{section.1}%
+\contentsline {section}{\numberline {2}Основные понятия с нуля}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Белок, аминокислота, остаток}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Укладка: первичная и третичная структура}{3}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Формат FASTA}{4}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Что значит «предсказать структуру»}{4}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Как это работает}{4}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Гомологи и множественное выравнивание (MSA)}{4}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Коэволюция: откуда берётся информация о форме}{5}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}AlphaFold 2: что происходит внутри}{5}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}ESMFold: чем он отличается}{6}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Параметры запуска из задания}{7}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Достоверность: pLDDT и PAE}{7}{section.4}%
+\contentsline {subsection}{\numberline {4.1}pLDDT}{7}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}PAE}{8}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Сравнение структур}{8}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Зачем нужно наложение}{8}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}RMSD: считаем вручную}{9}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Алгоритм Кабша: сдвиг и поворот}{9}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Итеративное отбрасывание и почему RMSD выводится дважды}{11}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Как строятся пары остатков}{11}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Две конформации киназы: DFG-in и DFG-out}{11}{section.6}%
+\contentsline {section}{\numberline {7}Что сделано в работе, шаг за шагом}{12}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Инструменты и честная оговорка}{12}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Этап 1. Границы фрагмента и пересчёт позиции}{13}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Этап 2. FASTA}{13}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Этапы 3--4. Предсказание и достоверность}{13}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Этапы 5--7. Визуализация и наложения}{14}{subsection.7.5}%
+\contentsline {subsection}{\numberline {7.6}Этап 8. Обобщение}{14}{subsection.7.6}%
+\contentsline {section}{\numberline {8}Результаты}{14}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Достоверность}{14}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Сравнение с экспериментом}{15}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Почему расхождение достигает 33 ангстрем}{15}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}WT против T315I}{16}{subsection.8.4}%
+\contentsline {section}{\numberline {9}Разбор кода}{17}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Структура проекта}{17}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Как устроена подмена источника моделей}{17}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Подбор сдвига нумерации}{18}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Итеративное отбрасывание}{18}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Честные ограничения работы}{18}{section.10}%
+\contentsline {section}{\numberline {11}Вероятные вопросы на защите}{19}{section.11}%
+\contentsline {section}{\numberline {12}Как повторить всё с нуля}{20}{section.12}%
+\contentsline {section}{\numberline {A}Словарь терминов}{21}{appendix.A}%
