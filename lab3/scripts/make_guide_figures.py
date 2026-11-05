@@ -107,9 +107,9 @@ def th_msa():
     grid[:, ca] = pair
     grid[:, cb] = np.where(pair == 'A', 'W', 'A')
 
-    fig, ax = plt.subplots(figsize=(7.6, 2.9))
+    fig, ax = plt.subplots(figsize=(7.6, 3.2))
     bare(ax)
-    ax.set_xlim(-2.4, cols); ax.set_ylim(-1.6, rows + .4)
+    ax.set_xlim(-2.4, cols); ax.set_ylim(-3.3, rows + .4)
     ax.invert_yaxis()
     for r in range(rows):
         ax.text(-2.3, r + .5, 'белок %d' % (r + 1), fontsize=7, color=INK2,
@@ -123,13 +123,13 @@ def th_msa():
             ax.text(c + .5, r + .5, grid[r, c], fontsize=7.5, ha='center',
                     va='center', color=col,
                     weight='bold' if c in (ca, cb) else 'normal')
-    ax.add_patch(FancyArrowPatch((ca + .5, -0.25), (cb + .5, -0.25),
-                                 connectionstyle='arc3,rad=-0.45',
+    ax.add_patch(FancyArrowPatch((ca + .5, -0.3), (cb + .5, -0.3),
+                                 connectionstyle='arc3,rad=-0.22',
                                  arrowstyle='<->', color=C2, lw=1.3))
-    ax.text((ca + cb) / 2 + .5, -1.35,
+    ax.text((ca + cb) / 2 + .5, -2.65,
             'две колонки меняются согласованно\n'
             'вывод: эти остатки рядом в пространстве',
-            ha='center', fontsize=8.5, color=C2)
+            ha='center', va='center', fontsize=8.5, color=C2)
     ax.set_title('Выравнивание родственных последовательностей (MSA):\n'
                  'из совместных замен виден контакт', fontsize=10)
     save(fig, 'th_msa.png')

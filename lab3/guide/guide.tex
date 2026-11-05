@@ -53,9 +53,10 @@
 \section{О чём эта работа и как она связана с предыдущими}
 
 В первой лабораторной мы собрали данные о мишени: белок ABL1, запись UniProt
-\code{P00519}, киназный домен 242--493, мутация T315I в остатке-«привратнике».
-Во второй --- взяли две \emph{экспериментальные} структуры (2HYY и 3QRJ),
-проверили их качество и подготовили рабочие файлы.
+\code{P00519}, киназный домен 242--493, мутация T315I в
+остатке-«привратнике» (gatekeeper). Во второй --- взяли две
+\emph{экспериментальные} структуры (2HYY и 3QRJ), проверили их качество,
+нумерацию и подготовили рабочие файлы.
 
 Третья работа отвечает на другой вопрос: \textbf{а можно ли узнать форму белка,
 вообще не ставя эксперимент?} Сегодня --- можно, и довольно точно. Программы
@@ -71,8 +72,8 @@
 \section{Основные понятия с нуля}
 
 Этот раздел не предполагает никаких предварительных знаний. Если что-то уже
-знакомо --- его можно пролистать; в приложении~\ref{app:glossary} есть краткий
-словарь всех терминов.
+знакомо --- его можно пролистать; в конце гайда есть словарь
+«Термины одной строкой» (с.~\pageref{app:glossary}).
 
 \subsection{Белок, аминокислота, остаток}
 
@@ -324,7 +325,7 @@ I = 0{,}5\log_2\frac{0{,}5}{0{,}5\cdot 0{,}5}
 
 \noindent\emph{Аналогия.} Прогноз погоды говорит не только «завтра дождь», но и
 «вероятность 85\,\%». pLDDT --- такая же приписка к каждому остатку: «здесь я
-уверен на 97, а вот тут всего на 58».
+уверен на 97, а вот тут всего на 57».
 
 \medskip
 \noindent\textbf{Числовой пример.} Пусть у фрагмента из пяти остатков pLDDT
@@ -336,7 +337,8 @@ I = 0{,}5\log_2\frac{0{,}5}{0{,}5\cdot 0{,}5}
 «низкая», и если именно он нас интересует --- усреднённая оценка вводит в
 заблуждение. Отсюда правило: \textbf{всегда смотреть pLDDT в интересующей
 позиции, а не только среднее}. В нашей работе это критично: среднее по всей
-цепи 1130 а.о. у модели AlphaFold DB равно 63,4, а по киназному домену --- 92,4.
+цепи 1130 а.о. у модели AlphaFold DB равно 63,37, а по киназному домену ---
+92,43.
 
 \subsection{PAE}
 
@@ -394,6 +396,7 @@ I = 0{,}5\log_2\frac{0{,}5}{0{,}5\cdot 0{,}5}
 это свойство окажется важным в следующем пункте.
 
 \subsection{Алгоритм Кабша: сдвиг и поворот}
+\label{sec:kabsch}
 
 Как найти наилучшее наложение? Задача решается в два шага.
 
@@ -509,9 +512,9 @@ $\mathrm{RMSD}=0{,}000$~\AA.
 не совпадают.
 \item \textbf{По номерам остатков} --- то, что сделано здесь. В работе №2
 проверено, что нумерация обеих экспериментальных структур совпадает с UniProt,
-а у моделей известен точный сдвиг ($+241$). Тогда сопоставление по номерам
-точнее: исключается риск, что алгоритм выравнивания сместит рамку на похожем
-участке.
+а нумерация моделей известна точно: 1--252 соответствуют 242--493 UniProt
+(сдвиг $+241$). Сопоставление по номерам исключает риск, что алгоритм
+выравнивания сместит рамку на похожем участке.
 \end{itemize}
 
 \section{Две конформации киназы: DFG-in и DFG-out}
@@ -575,8 +578,8 @@ AlphaFold2 для ABL1, с подлинными pLDDT и PAE. Её минус: �
 \subsection{Этап 1. Границы фрагмента и пересчёт позиции}
 
 Границы киназного домена взяты из UniProt (242--493) и совпадают с данными
-работы №2; скрипт дополнительно сверяет их с полем \emph{Domain} в записи, то
-есть ошибка переписывания исключена.
+работы №2; скрипт дополнительно сверяет их с полем \emph{Domain} в самой записи,
+то есть ошибка переписывания исключена.
 
 \begin{figure}[H]
 \centering
@@ -597,10 +600,10 @@ i = 315 - N + 1 = 315 - 242 + 1 = 74 .
 \noindent Скрипт не просто вычисляет $i$, а проверяет результат:
 
 \begin{lstlisting}[language=Python]
-assert full[MUT_POS_FULL - 1] == 'T'   # Thr315 in the full sequence
-assert wt[i - 1] == 'T'                # same residue inside the fragment
+assert full[MUT_POS_FULL - 1] == WT_AA   # Thr315 in the full sequence
+assert wt[i - 1] == WT_AA                # same residue inside the fragment
 diff = [k for k in range(len(wt)) if wt[k] != mut[k]]
-assert diff == [i - 1]                 # exactly one difference, at position i
+assert diff == [i - 1]                   # exactly one difference, at position i
 \end{lstlisting}
 
 Последняя проверка --- содержательная: она гарантирует, что в мутантной
@@ -615,7 +618,7 @@ n'}), потому что Windows по умолчанию пишет \code{CRLF}
 \subsection{Этапы 3--4. Предсказание и достоверность}
 
 Получены три модели (две рабочие и одна контрольная). pLDDT извлекается из поля
-B-фактора: в PDB-файле это колонка 61--66, куда предсказатели записывают свою
+B-фактора: в PDB-файле это колонки 61--66, куда предсказатели записывают свою
 оценку вместо обычной меры подвижности атома.
 
 \medskip
@@ -636,7 +639,7 @@ if vals and max(vals) <= 1.5:
 
 \subsection{Этап 8. Обобщение}
 
-Сводная таблица и заключение --- в отчёте.
+Сводная таблица, паспорт моделей и итоговый вывод --- в отчёте.
 
 \section{Результаты}
 \label{sec:results}
@@ -652,7 +655,7 @@ if vals and max(vals) <= 1.5:
 pLDDT в позиции 315 & 97,00 & 97,00 & 95,44 \\
 Доля остатков pLDDT $\ge 90$ & 79,8\,\% & 79,8\,\% & 79,0\,\% \\
 Доля остатков pLDDT $< 70$ & 4,4\,\% & 4,4\,\% & 5,2\,\% \\
-Минимум pLDDT & 57,0 & 57,0 & --- \\
+Минимум pLDDT & 57,0 & 57,0 & 55,5 \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -695,8 +698,8 @@ RMSD после отбрасывания, \AA & \textbf{0,656} & \textbf{0,728} 
 Это самый содержательный результат работы, и он подтверждён измерением, а не
 догадкой.
 
-\begin{center}
-\begin{tabular}{L{5.0cm}L{2.9cm}L{2.9cm}L{2.9cm}}
+\begin{center}\small
+\begin{tabular}{L{4.2cm}L{2.7cm}L{2.7cm}L{2.7cm}}
 \toprule
 \textbf{Структура} & \textbf{Phe382\,CZ -- Lys271\,CA} &
 \textbf{Phe382\,CZ -- Glu286\,CA} & \textbf{Asp381\,CG -- Lys271\,NZ} \\
@@ -710,8 +713,8 @@ AlphaFold DB & 13,38 & 9,62 & \textbf{3,92} \\
 \end{tabular}
 \end{center}
 
-Расстояние Asp381--Lys271 у всех трёх моделей составляет 3,9--4,5~\AA, а у обеих
-экспериментальных структур --- 7,7~\AA. Это признак \textbf{DFG-in} у моделей и
+Расстояние Asp381--Lys271 у всех трёх моделей составляет 3,92--4,51~\AA, а у обеих
+экспериментальных структур --- 7,67--7,76~\AA. Это признак \textbf{DFG-in} у моделей и
 \textbf{DFG-out} у эксперимента. Картина согласованная: два независимых
 предсказателя (ESMFold и AlphaFold2) дали один и тот же ответ, отличный от
 кристаллов.
@@ -724,7 +727,7 @@ AlphaFold DB & 13,38 & 9,62 & \textbf{3,92} \\
 конформацию свободного белка --- активную DFG-in.
 
 Заметьте, что модель честно об этом предупреждает: именно в участке 381--400
-pLDDT падает до 57--58, то есть до разряда «низкая достоверность». Два
+pLDDT падает до 57, то есть до разряда «низкая достоверность». Два
 независимых показателя --- pLDDT и отклонение от эксперимента --- указывают на
 один и тот же участок.
 
@@ -754,9 +757,24 @@ RMSD & \textbf{0,052}~\AA \\
 \caption{Остаток 315: основная цепь совпадает, различается форма боковой цепи.}
 \end{figure}
 
-\noindent 0,052~\AA{} --- это в 16 раз меньше, чем расхождение двух
+\noindent 0,052~\AA{} --- это почти в 16 раз меньше, чем расхождение двух
 \emph{кристаллических} форм одного белка (0,815~\AA{} в работе №2). Модели
 практически тождественны.
+
+\subsection{Главный вывод работы}
+\label{sec:glavnyj-vyvod}
+
+Совпадение моделей WT и T315I \textbf{не доказывает отсутствия функционального
+эффекта мутации}. Предсказатель получает на вход только последовательность;
+замена одного остатка из 252 почти не меняет наиболее вероятную укладку ---
+но резистентность определяется не укладкой, а потерей водородной связи и
+стерическим перекрытием входа в задний карман, то есть свойствами комплекса
+«белок--лиганд». Модель этого не видит: в ней нет лиганда и энергии связывания,
+и сама конформация --- DFG-in --- та, с которой иматиниб вообще не связывается.
+Численное подтверждение уже есть в работе №1: IC$_{50}$ иматиниба растёт
+с ${\approx}280$~нМ (WT) до $>10\,000$~нМ (T315I). Вывод об устойчивости
+требует методов, работающих с комплексом: докинга, расчёта свободной энергии
+связывания, экспериментальных данных активности.
 
 \section{Разбор кода}
 
@@ -788,6 +806,7 @@ RMSD & \textbf{0,052}~\AA \\
 
 \begin{lstlisting}[language=Python]
 def model_path(variant):
+    """Path to the model of variant 'WT'/'T315I' + its source label."""
     cf = _colabfold_candidate(variant)      # look in models/colabfold/ first
     if cf:
         return cf, 'ColabFold / AlphaFold2'
@@ -801,29 +820,53 @@ def model_path(variant):
 попадает в \code{data/*.json} и далее в таблицы. Поэтому в результатах всегда
 видно, чем именно получена каждая модель, и подмена не может пройти незаметно.
 
-\subsection{Подбор сдвига нумерации}
+\subsection{Пары остатков по номерам UniProt}
 
-Тот же приём, что в работе №2: не доверять совпадению номеров, а проверить по
-последовательности.
+В отличие от работы №2, где сдвиг нумерации \emph{искали} перебором по
+последовательности, здесь он известен заранее: модель нумеруется с 1, а домен
+начинается с 242, значит номер в модели $+241$ = номер в UniProt. Каждая
+структура превращается в словарь «номер UniProt $\to$ координаты C$\alpha$»:
 
 \begin{lstlisting}[language=Python]
-best = (0, -1.0)
-for offset in range(-40, 41):
-    hit = total = 0
-    for num, name in residues:
-        pos = num + offset
-        if 1 <= pos <= len(useq):
-            total += 1
-            if one_letter(name) == useq[pos - 1]:
-                hit += 1
-    if total and hit / total > best[1]:
-        best = (offset, hit / total)
+OFFSET = DOMAIN_START - 1     # 241: model numbering + OFFSET = UniProt numbering
+
+def ca_map(path, offset):
+    """{UniProt number: (residue name, CA coordinates)}."""
+    out = {}
+    for res in residues:
+        ca = res.find_atom('CA', '*')
+        if ca is not None:
+            out[res.seqid.num + offset] = (res.name, ca_pos)
+    return st, out
 \end{lstlisting}
+
+Пары --- это просто пересечение ключей двух словарей: экспериментальная
+структура передаётся с \code{offset = 0} (её нумерация уже UniProt, проверено
+в работе №2), модель --- с \code{offset = 241}.
+
+\subsection{Алгоритм Кабша в коде}
+
+Формулы из раздела~\ref{sec:kabsch} дословно переписаны в
+\code{superpose\_models.py}:
+
+\begin{lstlisting}[language=Python]
+def kabsch(P, Q):
+    pc, qc = P.mean(axis=0), Q.mean(axis=0)   # centroids (step 1)
+    H = (P - pc).T @ (Q - qc)                 # covariance matrix
+    U, _, Vt = np.linalg.svd(H)               # H = U * Sigma * V^T
+    d = np.sign(np.linalg.det(Vt.T @ U.T))    # reflection guard
+    R = Vt.T @ np.diag([1.0, 1.0, d]) @ U.T   # R = V D U^T
+    return R, qc - R @ pc                     # rotation and shift
+\end{lstlisting}
+
+Определитель в третьей-последней строке --- та самая поправка $D$: без неё при
+неудачной геометрии получилось бы зеркальное отражение.
 
 \subsection{Итеративное отбрасывание}
 
 \begin{lstlisting}[language=Python]
 keep = np.ones(len(common), dtype=bool)
+it = 0
 for it in range(1, 21):
     R, t = kabsch(P[keep], Q[keep])
     dev = np.linalg.norm((R @ P.T).T + t - Q, axis=1)
@@ -837,6 +880,113 @@ for it in range(1, 21):
 осталось меньше трёх (по двум точкам поворот не определён однозначно). Для
 наших данных сходится за 3--4 итерации.
 
+\section{Как повторить всё с нуля}
+
+\subsection{Предпосылки}
+
+\begin{itemize}[leftmargin=*,topsep=2pt,itemsep=2pt]
+\item \textbf{Python-окружение:} общий venv репозитория
+\code{karpenka\_labs/.venv} (Python 3.14; \code{gemmi}, \code{numpy},
+\code{matplotlib}, \code{requests}).
+\item \textbf{Папки \code{lab1} и \code{lab2} рядом с \code{lab3}}: скрипты
+читают \code{lab1/data/uniprot\_P00519.json} и
+\code{lab2/structures/*\_protein.pdb} напрямую.
+\item \textbf{Интернет} --- для API ESMFold и выгрузки AlphaFold DB (если
+модели ещё не скачаны).
+\item \textbf{\code{pdflatex}} с поддержкой кириллицы (пакеты T2A,
+\code{babel-russian}) --- для сборки документов.
+\end{itemize}
+
+\subsection{Порядок запуска}
+
+Команды ниже --- для Windows (как в README работы); в Linux/macOS вместо
+\code{..{\textbackslash}.venv{\textbackslash}Scripts{\textbackslash}python.exe}
+пишите \code{../.venv/bin/python}.
+
+\begin{lstlisting}
+cd lab3
+
+# 1. sequences and FASTA files (reads the lab1 UniProt dump)
+..\.venv\Scripts\python.exe scripts\prepare_sequences.py
+
+# 2. predictions
+#    option A: run both FASTA files from sequences\ in ColabFold (Google
+#              Colab), unpack the archives into models\colabfold\ (rank 1)
+#    option B (used here): ESMFold API, one POST per sequence
+#    plus the real AlphaFold2 model from AlphaFold DB:
+curl -L -A "Mozilla/5.0" -o models\AF-P00519-F1-model_v6.pdb ^
+     https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.pdb
+
+# 3. analysis
+..\.venv\Scripts\python.exe scripts\analyze_models.py
+..\.venv\Scripts\python.exe scripts\superpose_models.py
+..\.venv\Scripts\python.exe scripts\dfg_check.py
+
+# 4. figures
+..\.venv\Scripts\python.exe scripts\make_figures.py
+..\.venv\Scripts\python.exe scripts\make_guide_figures.py
+
+# 5. documents (twice each: TOC and refs are filled on the second pass)
+cd report && pdflatex report.tex && pdflatex report.tex
+cd ..\guide && pdflatex guide.tex && pdflatex guide.tex
+\end{lstlisting}
+
+Результаты каждого этапа пишутся в \code{data/*.json} --- это единственный
+источник чисел для отчёта и этого гайда.
+
+\subsection{Если делать в ChimeraX}
+
+\begin{lstlisting}
+open ABL1_WT_model.pdb
+cartoon #1/A
+select #1/A:74
+show sel atoms
+style sel stick
+
+# model against experiment
+close session
+open WT_protein.pdb
+open ABL1_WT_model.pdb
+matchmaker #2/A to #1/A pairing ss
+
+# the two models against each other
+close session
+open ABL1_WT_model.pdb
+open ABL1_T315I_model.pdb
+matchmaker #2/A to #1/A pairing ss
+select #1/A:74 | #2/A:74
+show sel atoms
+style sel stick
+\end{lstlisting}
+
+\subsection{Устранение типичных проблем}
+
+\begin{enumerate}[leftmargin=*,topsep=2pt,itemsep=3pt]
+\item \textbf{\code{ModuleNotFoundError: No module named 'gemmi'} (или
+\code{numpy}).} Скрипт запущен системным Python вместо venv. Вызывайте именно
+\code{..{\textbackslash}.venv{\textbackslash}Scripts{\textbackslash}python.exe}
+(Windows) или \code{../.venv/bin/python} (Linux).
+\item \textbf{\code{FileNotFoundError}: \code{uniprot\_P00519.json} или
+\code{WT\_protein.pdb}.} Папки \code{lab1} и \code{lab2} не лежат рядом с
+\code{lab3}. Скрипты читают их напрямую, других копий данных нет.
+\item \textbf{API ESMFold отвечает ошибкой 5xx или таймаут.} Публичный эндпоинт
+иногда перегружен --- просто повторить запрос через некоторое время. Лимит
+длины последовательности (порядка 400--500 а.о.) наш фрагмент из 252 а.о.
+проходит с запасом.
+\item \textbf{Средний pLDDT получился 0,93 вместо 93.} ESMFold пишет шкалу
+0--1; \code{common.plddt\_values()} приводит её к 0--100 автоматически, но при
+самостоятельном разборе файлов об этом надо помнить.
+\item \textbf{Веб-форма не принимает FASTA.} Проверьте, что файл в UTF-8 и с
+переводом строки LF: скрипт задаёт \code{newline='\textbackslash n'} явно, а
+вручную сохранённый файл на Windows может оказаться с CRLF и BOM.
+\item \textbf{В PDF пустое оглавление или «??» вместо ссылок.} \code{pdflatex}
+нужно запускать дважды.
+\item \textbf{Хотите настоящие ColabFold-модели.} Положите файлы ранга 1
+(имена вида \code{*\_rank\_001\_*.pdb}, вариант определяется по подстроке
+\code{T315I}) в \code{models/colabfold/} и перезапустите пункты 3--4: источник
+подхватится автоматически, а его метка попадёт в \code{data/*.json} и таблицы.
+\end{enumerate}
+
 \section{Честные ограничения работы}
 
 \begin{enumerate}[leftmargin=*,topsep=2pt,itemsep=3pt]
@@ -849,7 +999,7 @@ for it in range(1, 21):
 содержит иматиниб, 3QRJ --- ребастиниб, модели --- вообще ничего. Поэтому
 вклад мутации, вклад лиганда и вклад отсутствия лиганда в наблюдаемые различия
 разделить нельзя.
-\item \textbf{Вывод о DFG-in/DFG-out сделан по трём расстояниям.} Это
+\item \textbf{Вывод о DFG-in/DFG-out сделан по расстояниям.} Это
 общепринятые, но упрощённые признаки; строгая классификация конформаций киназ
 использует двугранные углы и специальные классификаторы. Вывод согласован у
 трёх моделей и двух кристаллов, но это не формальная классификация.
@@ -887,8 +1037,9 @@ pLDDT --- локальная оценка на один остаток. PAE --- 
 \medskip
 \textbf{Зачем вообще наложение, почему нельзя просто вычесть координаты?}\\
 Потому что начала отсчёта разные. Две одинаковые молекулы в разных системах
-координат дадут огромную разницу. В примере из раздела~5.3 одна и та же пара
-фигур даёт RMSD 2,000~\AA{} до наложения и 0,000~\AA{} после.
+координат дадут огромную разницу. В примере из
+раздела~\ref{sec:kabsch} одна и та же пара фигур даёт RMSD 2,000~\AA{} до
+наложения и 0,000~\AA{} после.
 
 \medskip
 \textbf{Почему Matchmaker печатает два RMSD?}\\
@@ -911,17 +1062,18 @@ pLDDT --- локальная оценка на один остаток. PAE --- 
 
 \medskip
 \textbf{Значит, мутация безвредна?}\\
-Нет, и это главная ловушка работы. Совпадение укладок говорит только о том, что
-белок не разрушен. По данным работы №1 IC$_{50}$ иматиниба растёт
-с ${\approx}280$~нМ до $>10\,000$~нМ. Вывод о резистентности требует методов,
-работающих с комплексом «белок--лиганд».
+Нет, и это главная ловушка работы (раздел~\ref{sec:glavnyj-vyvod}). Совпадение
+укладок говорит только о том, что белок не разрушен. По данным работы №1
+IC$_{50}$ иматиниба растёт с ${\approx}280$~нМ до $>10\,000$~нМ. Вывод о
+резистентности требует методов, работающих с комплексом «белок--лиганд».
 
 \medskip
 \textbf{Почему предсказание дало DFG-in, а кристалл --- DFG-out?}\\
 Кристаллы получены с ингибиторами типа II, которые связываются только с DFG-out
 и стабилизируют её. Предсказание строится без лиганда и выдаёт наиболее
-вероятную конформацию свободного белка. Подтверждено измерением: Asp381--Lys271
-равно 3,9--4,5~\AA{} у моделей против 7,7~\AA{} у кристаллов.
+вероятную конформацию свободного белка. Подтверждено измерением:
+Asp381--Lys271 равно 3,92--4,51~\AA{} у моделей против 7,67--7,76~\AA{} у
+кристаллов.
 
 \medskip
 \textbf{Можно ли докинговать иматиниб в предсказанную модель?}\\
@@ -935,69 +1087,26 @@ DFG-out. Нужна либо экспериментальная структур
 становится 74-м: $i = 315-242+1 = 74$. Без пересчёта выделится совсем другой
 остаток.
 
-\section{Как повторить всё с нуля}
+\section{Выводы}
 
-\begin{lstlisting}
-cd d:\uni\karpenka_labs\lab3
-
-# 1. sequences and FASTA files (reads lab1 UniProt dump)
-..\.venv\Scripts\python.exe scripts\prepare_sequences.py
-
-# 2. predictions
-#    option A: run ColabFold in Google Colab with both FASTA files,
-#              unpack the archives into models\colabfold\
-#    option B (used here): ESMFold API, one POST per sequence
-#    plus the real AlphaFold2 model from AlphaFold DB:
-curl -L -A "Mozilla/5.0" -o models\AF-P00519-F1-model_v6.pdb ^
-     https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.pdb
-
-# 3. analysis
-..\.venv\Scripts\python.exe scripts\analyze_models.py
-..\.venv\Scripts\python.exe scripts\superpose_models.py
-..\.venv\Scripts\python.exe scripts\dfg_check.py
-
-# 4. figures
-..\.venv\Scripts\python.exe scripts\make_figures.py
-..\.venv\Scripts\python.exe scripts\make_guide_figures.py
-
-# 5. documents (twice each)
-cd report && pdflatex report.tex && pdflatex report.tex
-cd ..\guide && pdflatex guide.tex && pdflatex guide.tex
-\end{lstlisting}
-
-Окружение --- общий venv лабораторных \code{karpenka\_labs/.venv}
-(Python 3.14; \code{gemmi}, \code{numpy}, \code{matplotlib}, \code{requests}).
-Папки \code{lab1} и \code{lab2} должны лежать рядом: из первой берётся
-последовательность UniProt, из второй --- экспериментальные структуры.
-
-\medskip
-\noindent\textbf{Если делать в ChimeraX:}
-
-\begin{lstlisting}
-open ABL1_WT_model.pdb
-cartoon #1/A
-select #1/A:74
-show sel atoms
-style sel stick
-
-# model against experiment
-close session
-open WT_protein.pdb
-open ABL1_WT_model.pdb
-matchmaker #2/A to #1/A pairing ss
-
-# the two models against each other
-close session
-open ABL1_WT_model.pdb
-open ABL1_T315I_model.pdb
-matchmaker #2/A to #1/A pairing ss
-select #1/A:74 | #2/A:74
-show sel atoms
-style sel stick
-\end{lstlisting}
+\begin{enumerate}[leftmargin=*,topsep=2pt,itemsep=3pt]
+\item Предсказание по последовательности воспроизводит структурированную часть
+киназного домена ABL1 с точностью уровня «два кристалла одного белка»:
+0,656~\AA{} (WT против 2HYY) и 0,728~\AA{} (T315I против 3QRJ) по 206 парам
+C$\alpha$ после итеративного отбрасывания.
+\item Достоверность моделей очень высокая: среднее pLDDT 93,24 и 93,25, в
+позиции мутации 97,00; доля остатков с pLDDT ниже 70 --- 4,4\,\%.
+\item Единственное крупное расхождение с экспериментом (петля активации,
+до 33,45~\AA) --- это не ошибка, а смена конформации: модели дают DFG-in,
+кристаллы с ингибиторами типа II --- DFG-out; низкий pLDDT (до 57) в этом
+участке предупреждает о ненадёжности заранее.
+\item Предсказанные WT и T315I неразличимы (0,052~\AA{} по всем 252 парам), и
+это главный методический урок: такое совпадение ничего не говорит о
+лекарственной устойчивости --- для неё нужны методы комплекса «белок--лиганд».
+\end{enumerate}
 
 \appendix
-\section{Словарь терминов}
+\section{Термины одной строкой}
 \label{app:glossary}
 
 \begin{longtable}{L{4.0cm}L{10.5cm}}
