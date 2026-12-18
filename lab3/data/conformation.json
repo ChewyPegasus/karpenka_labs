@@ -31,28 +31,28 @@
       "Asp381_CG__Lys271_NZ": 7.76
     },
     {
-      "label": "модель WT (ESMFold v1 (api.esmatlas.com))",
-      "file": "ESMFold_ABL1_WT.pdb",
+      "label": "модель WT (ColabFold / AlphaFold2)",
+      "file": "ColabFold_ABL1_WT_unrelaxed_rank_001_model_4.pdb",
       "res381": "ASP",
       "res382": "PHE",
       "res383": "GLY",
       "res315": "THR",
-      "Phe382_CZ__Lys271_CA": 14.02,
-      "Phe382_CZ__Glu286_CA": 9.15,
-      "Phe382_CZ__res315_CA": 10.75,
-      "Asp381_CG__Lys271_NZ": 4.51
+      "Phe382_CZ__Lys271_CA": 14.07,
+      "Phe382_CZ__Glu286_CA": 9.13,
+      "Phe382_CZ__res315_CA": 10.74,
+      "Asp381_CG__Lys271_NZ": 5.44
     },
     {
-      "label": "модель T315I (ESMFold v1 (api.esmatlas.com))",
-      "file": "ESMFold_ABL1_T315I.pdb",
+      "label": "модель T315I (ColabFold / AlphaFold2)",
+      "file": "ColabFold_ABL1_T315I_unrelaxed_rank_001_model_4.pdb",
       "res381": "ASP",
       "res382": "PHE",
       "res383": "GLY",
       "res315": "ILE",
-      "Phe382_CZ__Lys271_CA": 13.99,
-      "Phe382_CZ__Glu286_CA": 9.15,
-      "Phe382_CZ__res315_CA": 10.79,
-      "Asp381_CG__Lys271_NZ": 4.41
+      "Phe382_CZ__Lys271_CA": 14.06,
+      "Phe382_CZ__Glu286_CA": 9.24,
+      "Phe382_CZ__res315_CA": 10.84,
+      "Asp381_CG__Lys271_NZ": 5.42
     },
     {
       "label": "AlphaFold DB, киназный домен",

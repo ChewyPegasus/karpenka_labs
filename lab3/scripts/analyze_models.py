@@ -85,6 +85,25 @@ def main():
             'mean_level': C.plddt_level(info['mean']),
             'per_residue': [round(v, 2) for v in vals],
         })
+
+        extra = C.colabfold_scores(variant)
+        if extra:
+            if 'ptm' in extra:
+                info['ptm'] = round(extra['ptm'], 3)
+            if 'max_pae' in extra:
+                info['max_pae'] = round(extra['max_pae'], 2)
+            if 'msa_depth' in extra:
+                info['msa_depth'] = extra['msa_depth']
+            if 'config' in extra:
+                info['run_config'] = extra['config']
+            if 'pae' in extra:
+                import numpy as _np
+                pae = _np.array(extra['pae'], dtype=float)
+                info['pae_mean'] = round(float(pae.mean()), 2)
+                info['pae_max'] = round(float(pae.max()), 2)
+                lo = C.MUT_POS_FRAGMENT - 1
+                info['pae_mean_at_mut_pos'] = round(float(pae[lo].mean()), 2)
+
         report['models'][variant] = info
 
         print('=' * 68)

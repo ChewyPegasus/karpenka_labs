@@ -1,0 +1,44 @@
+{
+  "tool": "PyMOL 3.2.0a (open-source)",
+  "stage5": {
+    "WT": {
+      "residue": "THR",
+      "resi_in_model": 74
+    },
+    "T315I": {
+      "residue": "ILE",
+      "resi_in_model": 74
+    }
+  },
+  "stage6": {
+    "WT": {
+      "rmsd_pruned": 0.501,
+      "n_atoms_pruned": 201,
+      "cycles": 5,
+      "rmsd_all": 5.04,
+      "n_atoms_all": 251,
+      "raw_score": 1330.0,
+      "n_residues_aligned": 251,
+      "experiment": "2HYY"
+    },
+    "T315I": {
+      "rmsd_pruned": 0.463,
+      "n_atoms_pruned": 199,
+      "cycles": 5,
+      "rmsd_all": 4.927,
+      "n_atoms_all": 247,
+      "raw_score": 1306.0,
+      "n_residues_aligned": 247,
+      "experiment": "3QRJ"
+    }
+  },
+  "stage7": {
+    "rmsd_pruned": 0.114,
+    "n_atoms_pruned": 252,
+    "cycles": 0,
+    "rmsd_all": 0.114,
+    "n_atoms_all": 252,
+    "raw_score": 1339.0,
+    "n_residues_aligned": 252
+  }
+}

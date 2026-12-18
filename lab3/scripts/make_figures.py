@@ -91,6 +91,36 @@ def fig_plddt(pl):
 
 # ------------------------------------------------------------------ PAE
 def fig_pae():
+    """
+    PAE. Если есть собственные модели ColabFold -- рисуем их матрицы
+    (WT и T315I, нумерация UniProt). Иначе -- матрицу AlphaFold DB.
+    """
+    own = [(v, C.colabfold_scores(v)) for v in ('WT', 'T315I')]
+    own = [(v, d) for v, d in own if d and 'pae' in d]
+    if len(own) == 2:
+        fig, axes = plt.subplots(1, 2, figsize=(8.6, 4.0))
+        for ax, (variant, d) in zip(axes, own):
+            pae = np.array(d['pae'], dtype=float)
+            lo, hi = C.DOMAIN_START, C.DOMAIN_END
+            im = ax.imshow(pae, origin='upper', cmap='Greens_r', vmin=0,
+                           vmax=31.75, extent=[lo, hi, hi, lo],
+                           interpolation='nearest')
+            ax.set_xlabel('остаток (выравнивание по)')
+            ax.set_ylabel('остаток (ошибка у)')
+            ax.set_title('Модель %s, ColabFold/AlphaFold2' % variant,
+                         fontsize=9.5)
+            for v in (381, 405):
+                ax.axhline(v, color=C2, lw=.6)
+                ax.axvline(v, color=C2, lw=.6)
+            cb = fig.colorbar(im, ax=ax, fraction=.046, pad=.04)
+            cb.set_label('ожидаемая ошибка, Å', fontsize=8)
+        fig.suptitle('PAE предсказанных моделей (темнее — меньше ошибка); '
+                     'линии — границы петли активации 381–405', fontsize=10)
+        fig.tight_layout()
+        fig.savefig(os.path.join(C.FIG, 'fig_pae.png'), dpi=190)
+        plt.close(fig)
+        return True
+
     if not os.path.exists(C.ALPHAFOLD_PAE):
         return False
     with open(C.ALPHAFOLD_PAE, encoding='utf-8') as fh:

@@ -150,9 +150,18 @@ def th_plddt():
         ax.text((lo + hi) / 2, -0.52, long, ha='center', va='center',
                 fontsize=7.2, color=INK2)
     # подписи разведены по высоте, иначе накладываются: 93.2 и 92.4 рядом
-    for v, lab, col, y in ((58.0, 'петля активации, ~58', C2, 1.55),
-                           (93.2, 'наши модели, 93.2', C1, 2.15),
-                           (92.4, 'AlphaFold DB, 92.4', C3, 1.55)):
+    # числа берём из реального прогона, а не из памяти
+    import json
+    with open(os.path.join(C.DATA, 'plddt.json'), encoding='utf-8') as fh:
+        _d = json.load(fh)
+    _wt = _d['models']['WT']
+    _loop = min(_wt['per_residue'][381 - C.DOMAIN_START:406 - C.DOMAIN_START])
+    _ours = _wt['mean']
+    _afdb = _d['alphafold_db']['mean']
+
+    for v, lab, col, y in ((_loop, 'петля активации, %.0f' % _loop, C2, 1.55),
+                           (_ours, 'наши модели, %.1f' % _ours, C1, 2.15),
+                           (_afdb, 'AlphaFold DB, %.1f' % _afdb, C3, 1.55)):
         ax.annotate(lab, xy=(v, 1.02), xytext=(v - 16, y), ha='left',
                     fontsize=8, color=col, va='center',
                     arrowprops=dict(arrowstyle='->', color=col, lw=1.1,

@@ -9,7 +9,7 @@
 \contentsline {subsection}{\numberline {3.1}Гомологи и множественное выравнивание (MSA)}{4}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Коэволюция: откуда берётся информация о форме}{5}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}AlphaFold 2: что происходит внутри}{5}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}ESMFold: чем он отличается}{6}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.4}Что такое ColabFold и зачем он нужен}{6}{subsection.3.4}%
 \contentsline {subsection}{\numberline {3.5}Параметры запуска из задания}{7}{subsection.3.5}%
 \contentsline {section}{\numberline {4}Достоверность: pLDDT и PAE}{7}{section.4}%
 \contentsline {subsection}{\numberline {4.1}pLDDT}{7}{subsection.4.1}%
@@ -22,7 +22,7 @@
 \contentsline {subsection}{\numberline {5.5}Как строятся пары остатков}{11}{subsection.5.5}%
 \contentsline {section}{\numberline {6}Две конформации киназы: DFG-in и DFG-out}{11}{section.6}%
 \contentsline {section}{\numberline {7}Что сделано в работе, шаг за шагом}{12}{section.7}%
-\contentsline {subsection}{\numberline {7.1}Инструменты и честная оговорка}{12}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.1}Чем считали}{12}{subsection.7.1}%
 \contentsline {subsection}{\numberline {7.2}Этап 1. Границы фрагмента и пересчёт позиции}{13}{subsection.7.2}%
 \contentsline {subsection}{\numberline {7.3}Этап 2. FASTA}{13}{subsection.7.3}%
 \contentsline {subsection}{\numberline {7.4}Этапы 3--4. Предсказание и достоверность}{13}{subsection.7.4}%
@@ -31,21 +31,22 @@
 \contentsline {section}{\numberline {8}Результаты}{14}{section.8}%
 \contentsline {subsection}{\numberline {8.1}Достоверность}{14}{subsection.8.1}%
 \contentsline {subsection}{\numberline {8.2}Сравнение с экспериментом}{15}{subsection.8.2}%
-\contentsline {subsection}{\numberline {8.3}Почему расхождение достигает 33 ангстрем}{15}{subsection.8.3}%
-\contentsline {subsection}{\numberline {8.4}WT против T315I}{16}{subsection.8.4}%
-\contentsline {subsection}{\numberline {8.5}Главный вывод работы}{17}{subsection.8.5}%
-\contentsline {section}{\numberline {9}Разбор кода}{18}{section.9}%
-\contentsline {subsection}{\numberline {9.1}Структура проекта}{18}{subsection.9.1}%
-\contentsline {subsection}{\numberline {9.2}Как устроена подмена источника моделей}{18}{subsection.9.2}%
-\contentsline {subsection}{\numberline {9.3}Пары остатков по номерам UniProt}{18}{subsection.9.3}%
-\contentsline {subsection}{\numberline {9.4}Алгоритм Кабша в коде}{19}{subsection.9.4}%
-\contentsline {subsection}{\numberline {9.5}Итеративное отбрасывание}{19}{subsection.9.5}%
-\contentsline {section}{\numberline {10}Как повторить всё с нуля}{19}{section.10}%
-\contentsline {subsection}{\numberline {10.1}Предпосылки}{19}{subsection.10.1}%
-\contentsline {subsection}{\numberline {10.2}Порядок запуска}{20}{subsection.10.2}%
-\contentsline {subsection}{\numberline {10.3}Если делать в ChimeraX}{20}{subsection.10.3}%
-\contentsline {subsection}{\numberline {10.4}Устранение типичных проблем}{21}{subsection.10.4}%
-\contentsline {section}{\numberline {11}Честные ограничения работы}{21}{section.11}%
-\contentsline {section}{\numberline {12}Вероятные вопросы на защите}{22}{section.12}%
-\contentsline {section}{\numberline {13}Выводы}{23}{section.13}%
-\contentsline {section}{\numberline {A}Термины одной строкой}{23}{appendix.A}%
+\contentsline {subsection}{\numberline {8.3}Почему расхождение достигает 33 ангстрем}{16}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}WT против T315I}{17}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}Главный вывод работы}{18}{subsection.8.5}%
+\contentsline {section}{\numberline {9}Разбор кода}{19}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Структура проекта}{19}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Как устроена подмена источника моделей}{19}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Пары остатков по номерам UniProt}{19}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Алгоритм Кабша в коде}{20}{subsection.9.4}%
+\contentsline {subsection}{\numberline {9.5}Итеративное отбрасывание}{20}{subsection.9.5}%
+\contentsline {section}{\numberline {10}Как повторить всё с нуля}{20}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Предпосылки}{20}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Порядок запуска}{21}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Этапы 5--7 в PyMOL: что именно выполняется}{21}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}Устранение типичных проблем}{22}{subsection.10.4}%
+\contentsline {section}{\numberline {11}Честные ограничения работы}{23}{section.11}%
+\contentsline {section}{\numberline {12}Вероятные вопросы на защите}{23}{section.12}%
+\contentsline {section}{\numberline {13}Контрольные вопросы из задания}{24}{section.13}%
+\contentsline {section}{\numberline {14}Выводы}{25}{section.14}%
+\contentsline {section}{\numberline {A}Термины одной строкой}{25}{appendix.A}%

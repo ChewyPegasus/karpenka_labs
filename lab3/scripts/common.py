@@ -20,6 +20,7 @@ analyze_models.py, superpose_models.py, make_figures.py -- всё пересчи
 на настоящем AlphaFold2, отчёт и гайд подхватят новые числа из data/*.json.
 """
 import glob
+import json
 import os
 
 import gemmi
@@ -90,6 +91,56 @@ def _colabfold_candidate(variant):
                              and 'unrelaxed' not in os.path.basename(p).lower()
                              else 1, p))
     return hits[0]
+
+
+def colabfold_scores(variant):
+    """
+    Сопроводительные числа прогона ColabFold для варианта: pTM, max PAE,
+    матрица PAE. Возвращает None, если моделей ColabFold нет.
+    """
+    cf = _colabfold_candidate(variant)
+    if not cf:
+        return None
+    folder = os.path.dirname(cf)
+    out = {'folder': os.path.relpath(folder, LAB3).replace('\\', '/')}
+
+    scores = os.path.join(folder, 'scores_rank_001.json')
+    if os.path.exists(scores):
+        with open(scores, encoding='utf-8') as fh:
+            d = json.load(fh)
+        if 'ptm' in d:
+            out['ptm'] = float(d['ptm'])
+        if 'max_pae' in d:
+            out['max_pae'] = float(d['max_pae'])
+
+    pae = os.path.join(folder, 'predicted_aligned_error.json')
+    if os.path.exists(pae):
+        with open(pae, encoding='utf-8') as fh:
+            d = json.load(fh)
+        d = d[0] if isinstance(d, list) else d
+        key = next((k for k in ('predicted_aligned_error', 'pae', 'distance')
+                    if k in d), None)
+        if key:
+            out['pae'] = d[key]
+
+    msa = os.path.join(folder, 'msa.a3m.gz')
+    if os.path.exists(msa):
+        import gzip
+        n = 0
+        with gzip.open(msa, 'rt', encoding='utf-8', errors='replace') as fh:
+            for line in fh:
+                if line.startswith('>'):
+                    n += 1
+        out['msa_depth'] = n          # число последовательностей в MSA
+
+    cfg = os.path.join(folder, 'config.json')
+    if os.path.exists(cfg):
+        with open(cfg, encoding='utf-8') as fh:
+            c = json.load(fh)
+        out['config'] = {k: c[k] for k in (
+            'version', 'model_type', 'msa_mode', 'num_recycles', 'num_seeds',
+            'num_relax', 'use_templates', 'num_models', 'rank_by') if k in c}
+    return out
 
 
 def model_path(variant):
