@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.8)  18 DEC 2026 21:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.8)  19 DEC 2026 11:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -803,7 +803,7 @@ File: ../figures/pml_sup_T315I.png Graphic file (type png)
 Package pdftex.def Info: ../figures/pml_sup_T315I.png  used on input line 175.
 (pdftex.def)             Requested size: 211.51701pt x 152.29828pt.
  [3 <../figures/pml_sup_WT.png> <../figures/pml_sup_T315I.png>]
-[4] (report.aux)
+[4] [5] (report.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -812,8 +812,8 @@ Package rerunfilecheck Info: File `report.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 16070 strings out of 467871
- 255565 string characters out of 5431363
+ 16071 strings out of 467871
+ 255571 string characters out of 5431363
  727309 words of memory out of 5000000
  44729 multiletter control sequences out of 15000+600000
  639877 words of font info for 69 fonts, out of 8000000 for 9000
@@ -832,9 +832,9 @@ pe1/public/cm-super/sfrm1095.pfb><D:/Install/miktex/fonts/type1/public/cm-super
 nstall/miktex/fonts/type1/public/cm-super/sfti1200.pfb><D:/Install/miktex/fonts
 /type1/public/cm-super/sftt1095.pfb><D:/Install/miktex/fonts/type1/public/cm-su
 per/sftt1200.pfb>
-Output written on report.pdf (4 pages, 2033994 bytes).
+Output written on report.pdf (5 pages, 2046211 bytes).
 PDF statistics:
- 118 PDF objects out of 1000 (max. 8388607)
- 8 named destinations out of 1000 (max. 500000)
+ 122 PDF objects out of 1000 (max. 8388607)
+ 9 named destinations out of 1000 (max. 500000)
  8774 words of extra memory for PDF output out of 10000 (max. 10000000)
 

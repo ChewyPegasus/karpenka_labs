@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.8)  19 DEC 2026 09:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.8)  19 DEC 2026 11:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -769,35 +769,51 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T2A).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>> [1
+<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
+Underfull \hbox (badness 2253) in paragraph at lines 78--86
+\T2A/cmr/m/n/12 ко-манд: \T2A/cmtt/m/n/10.95 open $\OMS/cmsy/m/n/12 !$ \T2A/cmt
+t/m/n/10.95 cmd.load\T2A/cmr/m/n/12 ; \T2A/cmtt/m/n/10.95 cartoon #1 $\OMS/cmsy
+/m/n/12 !$ [][]\T2A/cmtt/m/n/12 cmd.show("cartoon", ...)[]\T2A/cmr/m/n/12 ; \T2
+A/cmtt/m/n/10.95 select #1:STI $\OMS/cmsy/m/n/12 !$
+ []
+
+
+Underfull \hbox (badness 5359) in paragraph at lines 78--86
+\T2A/cmr/m/n/12 се-лек-тор [][]\T2A/cmtt/m/n/12 resn STI[]\T2A/cmr/m/n/12 ; \T2
+A/cmtt/m/n/10.95 style sel stick $\OMS/cmsy/m/n/12 !$ [][]\T2A/cmtt/m/n/12 cmd.
+show("sticks", ...)[]\T2A/cmr/m/n/12 ; \T2A/cmtt/m/n/10.95 select #1/A:318 $\OM
+S/cmsy/m/n/12 !$
+ []
+
+[1
 
 {C:/Users/never/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{D:/Install/mi
 ktex/fonts/enc/dvips/cm-super/cm-super-t2a.enc}]
-<../plip/2HYY/2HYY_STI_A_600.png, id=28, 1204.5pt x 803.0pt>
+<../plip/2HYY/2HYY_STI_A_600.png, id=29, 1204.5pt x 803.0pt>
 File: ../plip/2HYY/2HYY_STI_A_600.png Graphic file (type png)
 <use ../plip/2HYY/2HYY_STI_A_600.png>
 Package pdftex.def Info: ../plip/2HYY/2HYY_STI_A_600.png  used on input line 17
-3.
+7.
 (pdftex.def)             Requested size: 248.16776pt x 162.06004pt.
-<../plip/3QRJ/3QRJ_919_A_2.png, id=31, 1204.5pt x 803.0pt>
+<../plip/3QRJ/3QRJ_919_A_2.png, id=32, 1204.5pt x 803.0pt>
 File: ../plip/3QRJ/3QRJ_919_A_2.png Graphic file (type png)
 <use ../plip/3QRJ/3QRJ_919_A_2.png>
-Package pdftex.def Info: ../plip/3QRJ/3QRJ_919_A_2.png  used on input line 177.
+Package pdftex.def Info: ../plip/3QRJ/3QRJ_919_A_2.png  used on input line 181.
 
 (pdftex.def)             Requested size: 248.16776pt x 162.06004pt.
-<../figures/pml_site_WT.png, id=33, 357.4956pt x 271.0125pt>
+<../figures/pml_site_WT.png, id=34, 357.4956pt x 271.0125pt>
 File: ../figures/pml_site_WT.png Graphic file (type png)
 <use ../figures/pml_site_WT.png>
-Package pdftex.def Info: ../figures/pml_site_WT.png  used on input line 189.
+Package pdftex.def Info: ../figures/pml_site_WT.png  used on input line 193.
 (pdftex.def)             Requested size: 263.36092pt x 199.66113pt.
  [2 <../plip/2HYY/2HYY_STI_A_600.png> <../plip/3QRJ/3QRJ_919_A_2.png>]
-<../figures/fig_residues.png, id=47, 607.068pt x 231.264pt>
+<../figures/fig_residues.png, id=48, 607.068pt x 231.264pt>
 File: ../figures/fig_residues.png Graphic file (type png)
 <use ../figures/fig_residues.png>
-Package pdftex.def Info: ../figures/fig_residues.png  used on input line 224.
+Package pdftex.def Info: ../figures/fig_residues.png  used on input line 228.
 (pdftex.def)             Requested size: 405.16885pt x 154.3497pt.
  [3 <../figures/pml_site_WT.png (PNG copy)> <../figures/fig_residues.png>] [4] 
-(report.aux)
+[5] (report.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -806,27 +822,29 @@ Package rerunfilecheck Info: File `report.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 16148 strings out of 467871
- 256818 string characters out of 5431363
- 737071 words of memory out of 5000000
- 44808 multiletter control sequences out of 15000+600000
- 640565 words of font info for 68 fonts, out of 8000000 for 9000
+ 16143 strings out of 467871
+ 256722 string characters out of 5431363
+ 738071 words of memory out of 5000000
+ 44805 multiletter control sequences out of 15000+600000
+ 640255 words of font info for 67 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,12n,79p,1005b,617s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <D:/Install/miktex/fonts/type1/public/amsfonts/cm/cmmi10.pfb><D:/Install/mikt
-ex/fonts/type1/public/amsfonts/cm/cmr8.pfb><D:/Install/miktex/fonts/type1/publi
-c/amsfonts/cm/cmsy10.pfb><D:/Install/miktex/fonts/type1/public/amsfonts/cm/cmsy
-8.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfbx1000.pfb><D:/Install/m
-iktex/fonts/type1/public/cm-super/sfbx1095.pfb><D:/Install/miktex/fonts/type1/p
-ublic/cm-super/sfbx1200.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfbx
-1440.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfrm1000.pfb><D:/Instal
-l/miktex/fonts/type1/public/cm-super/sfrm1095.pfb><D:/Install/miktex/fonts/type
-1/public/cm-super/sfrm1200.pfb><D:/Install/miktex/fonts/type1/public/cm-super/s
-frm1440.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfti1200.pfb><D:/Ins
-tall/miktex/fonts/type1/public/cm-super/sftt1095.pfb>
-Output written on report.pdf (4 pages, 1048323 bytes).
+ex/fonts/type1/public/amsfonts/cm/cmmi8.pfb><D:/Install/miktex/fonts/type1/publ
+ic/amsfonts/cm/cmr8.pfb><D:/Install/miktex/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb><D:/Install/miktex/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/Install/m
+iktex/fonts/type1/public/cm-super/sfbx1000.pfb><D:/Install/miktex/fonts/type1/p
+ublic/cm-super/sfbx1095.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfbx
+1200.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfbx1440.pfb><D:/Instal
+l/miktex/fonts/type1/public/cm-super/sfrm1000.pfb><D:/Install/miktex/fonts/type
+1/public/cm-super/sfrm1095.pfb><D:/Install/miktex/fonts/type1/public/cm-super/s
+frm1200.pfb><D:/Install/miktex/fonts/type1/public/cm-super/sfrm1440.pfb><D:/Ins
+tall/miktex/fonts/type1/public/cm-super/sfti1200.pfb><D:/Install/miktex/fonts/t
+ype1/public/cm-super/sftt1095.pfb><D:/Install/miktex/fonts/type1/public/cm-supe
+r/sftt1200.pfb>
+Output written on report.pdf (5 pages, 1085428 bytes).
 PDF statistics:
- 107 PDF objects out of 1000 (max. 8388607)
- 12 named destinations out of 1000 (max. 500000)
- 8757 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 120 PDF objects out of 1000 (max. 8388607)
+ 13 named destinations out of 1000 (max. 500000)
+ 7733 words of extra memory for PDF output out of 10000 (max. 10000000)
 

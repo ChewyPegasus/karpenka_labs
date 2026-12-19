@@ -8,7 +8,7 @@
 ## Что где лежит
 
 ```
-report/report.tex        отчёт по заданию (4 страницы) -> report/report.pdf
+report/report.tex        отчёт по заданию (4 страницы + ответы на контрольные вопросы) -> report/report.pdf
 guide/guide.tex          подробный разбор с нуля: теория, код, ответы на защите -> guide/guide.pdf
 plip/2HYY/, plip/3QRJ/   сырые выгрузки веб-сервиса PLIP: report.txt, report.xml, PNG, страница результатов
 data/                    ligands.json, interactions.json, geometry_check.json, activity.json, plip_thresholds.json
