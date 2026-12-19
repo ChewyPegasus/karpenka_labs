@@ -1,0 +1,51 @@
+{
+  "source": "lab1\\BCR_ABL_dataset.csv",
+  "n_rows": 78,
+  "compounds_in_dataset": [
+    "Asciminib",
+    "Axitinib",
+    "Bosutinib",
+    "Dasatinib",
+    "Imatinib",
+    "Nilotinib",
+    "Ponatinib"
+  ],
+  "summary": {
+    "Imatinib/WT": {
+      "compound": "Imatinib",
+      "mutation": "WT",
+      "n": 9,
+      "censored_greater_than": 0,
+      "median_nM": 280.0,
+      "min_nM": 75.0,
+      "max_nM": 7700.0
+    },
+    "Imatinib/T315I": {
+      "compound": "Imatinib",
+      "mutation": "T315I",
+      "n": 8,
+      "censored_greater_than": 7,
+      "median_nM": 7577.5,
+      "min_nM": 1000.0,
+      "max_nM": 10000.0
+    },
+    "Rebastinib/WT": {
+      "compound": "Rebastinib",
+      "mutation": "WT",
+      "n": 0,
+      "censored_greater_than": 0,
+      "median_nM": null,
+      "min_nM": null,
+      "max_nM": null
+    },
+    "Rebastinib/T315I": {
+      "compound": "Rebastinib",
+      "mutation": "T315I",
+      "n": 0,
+      "censored_greater_than": 0,
+      "median_nM": null,
+      "min_nM": null,
+      "max_nM": null
+    }
+  }
+}

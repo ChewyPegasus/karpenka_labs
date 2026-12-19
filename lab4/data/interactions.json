@@ -1,0 +1,1104 @@
+{
+  "source": "PLIP web service, plip-tool.biotec.tu-dresden.de",
+  "variants": {
+    "WT": {
+      "variant": "WT",
+      "pdb_id": "2HYY",
+      "plip_version": "2.4.0",
+      "plip_date": "2026/12/19",
+      "ligand": {
+        "hetid": "STI",
+        "chain": "A",
+        "position": "600",
+        "type": "SMALLMOLECULE",
+        "smiles": "CN1CCN(CC1)Cc1ccc(cc1)C(=O)Nc1ccc(c(c1)Nc1nccc(n1)c1cccnc1)C",
+        "name": "imatinib",
+        "num_heavy_atoms": "37",
+        "num_hbd": "2",
+        "num_hba": "6",
+        "num_aromatic_rings": "4",
+        "num_rotatable_bonds": "8",
+        "molweight": "493.6027399999998",
+        "logp": "4.612100000000002"
+      },
+      "counts": {
+        "hydrophobic": 10,
+        "hbond": 4,
+        "water_bridge": 0,
+        "salt_bridge": 2,
+        "pi_stack": 1,
+        "pi_cation": 0,
+        "halogen": 0,
+        "metal": 0
+      },
+      "total": 17,
+      "residues_involved": [
+        248,
+        253,
+        256,
+        269,
+        286,
+        299,
+        313,
+        315,
+        318,
+        370,
+        381,
+        382
+      ],
+      "n_residues_involved": 12,
+      "contacts_at_315": [
+        {
+          "kind": "hbond",
+          "restype": "THR",
+          "dist": 3.01
+        },
+        {
+          "kind": "hydrophobic",
+          "restype": "THR",
+          "dist": 3.88
+        }
+      ],
+      "interactions": [
+        {
+          "resnr": 248,
+          "restype": "LEU",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.63",
+          "ligcarbonidx": "8361",
+          "protcarbonidx": "114",
+          "ligcoo": [
+            20.668,
+            11.809,
+            14.959
+          ],
+          "protcoo": [
+            21.873,
+            9.215,
+            17.198
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.63,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 253,
+          "restype": "TYR",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.70",
+          "ligcarbonidx": "8360",
+          "protcarbonidx": "145",
+          "ligcoo": [
+            22.036,
+            12.177,
+            14.839
+          ],
+          "protcoo": [
+            24.215,
+            14.118,
+            17.108
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.7,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 253,
+          "restype": "TYR",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "centdist": "5.03",
+          "angle": "78.26",
+          "offset": "1.48",
+          "type": "T",
+          "ligcoo": [
+            18.911,
+            12.602,
+            17.099
+          ],
+          "protcoo": [
+            23.327,
+            14.905,
+            17.834
+          ],
+          "kind": "pi_stack",
+          "main_dist": 5.03,
+          "main_dist_field": "centdist"
+        },
+        {
+          "resnr": 256,
+          "restype": "VAL",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.92",
+          "ligcarbonidx": "8366",
+          "protcarbonidx": "167",
+          "ligcoo": [
+            20.266,
+            12.828,
+            17.228
+          ],
+          "protcoo": [
+            19.966,
+            10.181,
+            20.11
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.92,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 269,
+          "restype": "ALA",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.62",
+          "ligcarbonidx": "8395",
+          "protcarbonidx": "277",
+          "ligcoo": [
+            16.075,
+            10.053,
+            18.815
+          ],
+          "protcoo": [
+            18.427,
+            8.356,
+            16.648
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.62,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 286,
+          "restype": "GLU",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "sidechain": "True",
+          "dist_h-a": "2.24",
+          "dist_d-a": "3.09",
+          "don_angle": "143.11",
+          "protisdon": "False",
+          "donoridx": "8378",
+          "donortype": "Nam",
+          "acceptoridx": "400",
+          "acceptortype": "O2",
+          "ligcoo": [
+            12.659,
+            14.735,
+            18.814
+          ],
+          "protcoo": [
+            12.114,
+            15.014,
+            21.842
+          ],
+          "kind": "hbond",
+          "main_dist": 3.09,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 299,
+          "restype": "VAL",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.96",
+          "ligcarbonidx": "8377",
+          "protcarbonidx": "495",
+          "ligcoo": [
+            14.506,
+            13.401,
+            17.688
+          ],
+          "protcoo": [
+            13.165,
+            14.244,
+            14.057
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.96,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 313,
+          "restype": "ILE",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.83",
+          "ligcarbonidx": "8374",
+          "protcarbonidx": "599",
+          "ligcoo": [
+            14.285,
+            11.539,
+            19.714
+          ],
+          "protcoo": [
+            11.085,
+            9.599,
+            20.54
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.83,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 315,
+          "restype": "THR",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "sidechain": "True",
+          "dist_h-a": "2.34",
+          "dist_d-a": "3.01",
+          "don_angle": "124.55",
+          "protisdon": "False",
+          "donoridx": "8371",
+          "donortype": "Npl",
+          "acceptoridx": "614",
+          "acceptortype": "O3",
+          "ligcoo": [
+            16.254,
+            12.125,
+            16.695
+          ],
+          "protcoo": [
+            14.889,
+            9.816,
+            15.321
+          ],
+          "kind": "hbond",
+          "main_dist": 3.01,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 315,
+          "restype": "THR",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.88",
+          "ligcarbonidx": "8373",
+          "protcarbonidx": "615",
+          "ligcoo": [
+            15.234,
+            11.305,
+            18.732
+          ],
+          "protcoo": [
+            12.57,
+            10.243,
+            16.121
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.88,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 318,
+          "restype": "MET",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "sidechain": "False",
+          "dist_h-a": "2.00",
+          "dist_d-a": "2.94",
+          "don_angle": "158.24",
+          "protisdon": "True",
+          "donoridx": "636",
+          "donortype": "Nam",
+          "acceptoridx": "8363",
+          "acceptortype": "Nar",
+          "ligcoo": [
+            20.892,
+            10.57,
+            12.904
+          ],
+          "protcoo": [
+            19.652,
+            9.668,
+            10.399
+          ],
+          "kind": "hbond",
+          "main_dist": 2.94,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 370,
+          "restype": "LEU",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.71",
+          "ligcarbonidx": "8360",
+          "protcarbonidx": "1062",
+          "ligcoo": [
+            22.036,
+            12.177,
+            14.839
+          ],
+          "protcoo": [
+            20.456,
+            14.781,
+            12.716
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.71,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 381,
+          "restype": "ASP",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "sidechain": "False",
+          "dist_h-a": "2.08",
+          "dist_d-a": "2.98",
+          "don_angle": "150.55",
+          "protisdon": "True",
+          "donoridx": "1137",
+          "donortype": "Nam",
+          "acceptoridx": "8394",
+          "acceptortype": "O2",
+          "ligcoo": [
+            13.399,
+            15.803,
+            16.931
+          ],
+          "protcoo": [
+            14.471,
+            18.582,
+            16.816
+          ],
+          "kind": "hbond",
+          "main_dist": 2.98,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 381,
+          "restype": "ASP",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.68",
+          "ligcarbonidx": "8380",
+          "protcarbonidx": "1141",
+          "ligcoo": [
+            11.455,
+            16.642,
+            17.9
+          ],
+          "protcoo": [
+            13.229,
+            19.796,
+            18.55
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.68,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 381,
+          "restype": "ASP",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "5.49",
+          "protispos": "False",
+          "lig_group": "Tertamine",
+          "ligcoo": [
+            8.15,
+            22.812,
+            20.447
+          ],
+          "protcoo": [
+            13.339,
+            21.015,
+            20.284
+          ],
+          "kind": "salt_bridge",
+          "main_dist": 5.49,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 381,
+          "restype": "ASP",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "5.34",
+          "protispos": "False",
+          "lig_group": "Tertamine",
+          "ligcoo": [
+            8.191,
+            20.406,
+            18.988
+          ],
+          "protcoo": [
+            13.339,
+            21.015,
+            20.284
+          ],
+          "kind": "salt_bridge",
+          "main_dist": 5.34,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 382,
+          "restype": "PHE",
+          "reschain": "A",
+          "resnr_lig": "600",
+          "restype_lig": "STI",
+          "reschain_lig": "A",
+          "dist": "3.86",
+          "ligcarbonidx": "8366",
+          "protcarbonidx": "1154",
+          "ligcoo": [
+            20.266,
+            12.828,
+            17.228
+          ],
+          "protcoo": [
+            18.01,
+            15.799,
+            16.255
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.86,
+          "main_dist_field": "dist"
+        }
+      ],
+      "bs_residues_in_contact": 12,
+      "copies_in_entry": [
+        {
+          "chain": "A",
+          "position": "600",
+          "counts": {
+            "hydrophobic": 10,
+            "hbond": 4,
+            "salt_bridge": 2,
+            "pi_stack": 1
+          },
+          "total": 17,
+          "n_residues": 12,
+          "contacts_at_315": 2
+        },
+        {
+          "chain": "B",
+          "position": "600",
+          "counts": {
+            "hydrophobic": 6,
+            "hbond": 4,
+            "pi_stack": 1
+          },
+          "total": 11,
+          "n_residues": 9,
+          "contacts_at_315": 2
+        },
+        {
+          "chain": "C",
+          "position": "600",
+          "counts": {
+            "hydrophobic": 7,
+            "hbond": 4,
+            "pi_stack": 1
+          },
+          "total": 12,
+          "n_residues": 9,
+          "contacts_at_315": 2
+        },
+        {
+          "chain": "D",
+          "position": "600",
+          "counts": {
+            "hydrophobic": 11,
+            "hbond": 4,
+            "pi_stack": 1
+          },
+          "total": 16,
+          "n_residues": 13,
+          "contacts_at_315": 1
+        }
+      ]
+    },
+    "T315I": {
+      "variant": "T315I",
+      "pdb_id": "3QRJ",
+      "plip_version": "2.4.0",
+      "plip_date": "2026/12/19",
+      "ligand": {
+        "hetid": "919",
+        "chain": "A",
+        "position": "2",
+        "type": "SMALLMOLECULE",
+        "smiles": "CNC(=O)c1nccc(c1)Oc1ccc(c(c1)F)NC(=O)Nc1cc(nn1c1ccc2c(c1)cccn2)C(C)(C)C",
+        "name": "rebastinib",
+        "num_heavy_atoms": "41",
+        "num_hbd": "3",
+        "num_hba": "5",
+        "num_aromatic_rings": "5",
+        "num_rotatable_bonds": "10",
+        "molweight": "553.5868232",
+        "logp": "6.5849"
+      },
+      "counts": {
+        "hydrophobic": 11,
+        "hbond": 5,
+        "water_bridge": 1,
+        "salt_bridge": 0,
+        "pi_stack": 0,
+        "pi_cation": 0,
+        "halogen": 0,
+        "metal": 0
+      },
+      "total": 17,
+      "residues_involved": [
+        248,
+        271,
+        286,
+        293,
+        299,
+        315,
+        318,
+        359,
+        380,
+        381,
+        382
+      ],
+      "n_residues_involved": 11,
+      "contacts_at_315": [
+        {
+          "kind": "hydrophobic",
+          "restype": "ILE",
+          "dist": 3.28
+        },
+        {
+          "kind": "hydrophobic",
+          "restype": "ILE",
+          "dist": 3.96
+        }
+      ],
+      "interactions": [
+        {
+          "resnr": 248,
+          "restype": "LEU",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.32",
+          "ligcarbonidx": "4195",
+          "protcarbonidx": "127",
+          "ligcoo": [
+            3.841,
+            -19.069,
+            31.231
+          ],
+          "protcoo": [
+            2.389,
+            -19.939,
+            34.09
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.32,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 271,
+          "restype": "LYS",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist_a-w": "3.74",
+          "dist_d-w": "3.84",
+          "don_angle": "129.49",
+          "water_angle": "93.83",
+          "protisdon": "True",
+          "donor_idx": "306",
+          "donortype": "N3",
+          "acceptor_idx": "4189",
+          "acceptortype": "Nar",
+          "water_idx": "4371",
+          "ligcoo": [
+            4.745,
+            -4.374,
+            29.944
+          ],
+          "protcoo": [
+            3.472,
+            -8.967,
+            33.092
+          ],
+          "kind": "water_bridge",
+          "main_dist": 3.74,
+          "main_dist_field": "dist_a-w"
+        },
+        {
+          "resnr": 286,
+          "restype": "GLU",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "sidechain": "True",
+          "dist_h-a": "2.18",
+          "dist_d-a": "2.98",
+          "don_angle": "137.91",
+          "protisdon": "False",
+          "donoridx": "4211",
+          "donortype": "Nam",
+          "acceptoridx": "397",
+          "acceptortype": "O2",
+          "ligcoo": [
+            3.773,
+            -11.909,
+            28.438
+          ],
+          "protcoo": [
+            3.093,
+            -9.206,
+            29.505
+          ],
+          "kind": "hbond",
+          "main_dist": 2.98,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 286,
+          "restype": "GLU",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "sidechain": "True",
+          "dist_h-a": "2.03",
+          "dist_d-a": "2.94",
+          "don_angle": "151.74",
+          "protisdon": "False",
+          "donoridx": "4209",
+          "donortype": "Nam",
+          "acceptoridx": "397",
+          "acceptortype": "O2",
+          "ligcoo": [
+            4.723,
+            -10.184,
+            27.268
+          ],
+          "protcoo": [
+            3.093,
+            -9.206,
+            29.505
+          ],
+          "kind": "hbond",
+          "main_dist": 2.94,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 286,
+          "restype": "GLU",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.82",
+          "ligcarbonidx": "4184",
+          "protcarbonidx": "394",
+          "ligcoo": [
+            4.686,
+            -5.081,
+            27.666
+          ],
+          "protcoo": [
+            1.815,
+            -7.449,
+            28.547
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.82,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 286,
+          "restype": "GLU",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.87",
+          "ligcarbonidx": "4186",
+          "protcarbonidx": "394",
+          "ligcoo": [
+            5.491,
+            -6.558,
+            29.375
+          ],
+          "protcoo": [
+            1.815,
+            -7.449,
+            28.547
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.87,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 293,
+          "restype": "ILE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.75",
+          "ligcarbonidx": "4220",
+          "protcarbonidx": "442",
+          "ligcoo": [
+            6.021,
+            -10.131,
+            22.005
+          ],
+          "protcoo": [
+            3.458,
+            -9.094,
+            19.468
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.75,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 299,
+          "restype": "VAL",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.92",
+          "ligcarbonidx": "4198",
+          "protcarbonidx": "489",
+          "ligcoo": [
+            4.369,
+            -14.304,
+            28.568
+          ],
+          "protcoo": [
+            3.593,
+            -16.231,
+            25.238
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.92,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 315,
+          "restype": "ILE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.28",
+          "ligcarbonidx": "4201",
+          "protcarbonidx": "615",
+          "ligcoo": [
+            2.619,
+            -14.508,
+            30.688
+          ],
+          "protcoo": [
+            -0.453,
+            -14.38,
+            29.556
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.28,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 315,
+          "restype": "ILE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.96",
+          "ligcarbonidx": "4197",
+          "protcarbonidx": "614",
+          "ligcoo": [
+            2.763,
+            -18.428,
+            29.206
+          ],
+          "protcoo": [
+            0.706,
+            -16.378,
+            26.507
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.96,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 318,
+          "restype": "MET",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "sidechain": "False",
+          "dist_h-a": "2.24",
+          "dist_d-a": "3.15",
+          "don_angle": "153.06",
+          "protisdon": "True",
+          "donoridx": "636",
+          "donortype": "Nam",
+          "acceptoridx": "4193",
+          "acceptortype": "Nar",
+          "ligcoo": [
+            3.436,
+            -20.7,
+            29.509
+          ],
+          "protcoo": [
+            2.63,
+            -23.062,
+            27.591
+          ],
+          "kind": "hbond",
+          "main_dist": 3.15,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 318,
+          "restype": "MET",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "sidechain": "False",
+          "dist_h-a": "2.21",
+          "dist_d-a": "2.76",
+          "don_angle": "113.67",
+          "protisdon": "False",
+          "donoridx": "4217",
+          "donortype": "Nam",
+          "acceptoridx": "639",
+          "acceptortype": "O2",
+          "ligcoo": [
+            4.249,
+            -22.686,
+            31.357
+          ],
+          "protcoo": [
+            4.844,
+            -24.301,
+            29.205
+          ],
+          "kind": "hbond",
+          "main_dist": 2.76,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 359,
+          "restype": "PHE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.76",
+          "ligcarbonidx": "4222",
+          "protcarbonidx": "980",
+          "ligcoo": [
+            7.198,
+            -8.107,
+            22.307
+          ],
+          "protcoo": [
+            7.187,
+            -5.394,
+            19.709
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.76,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 380,
+          "restype": "ALA",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.94",
+          "ligcarbonidx": "4198",
+          "protcarbonidx": "1145",
+          "ligcoo": [
+            4.369,
+            -14.304,
+            28.568
+          ],
+          "protcoo": [
+            7.754,
+            -14.842,
+            26.62
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.94,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 381,
+          "restype": "ASP",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "sidechain": "False",
+          "dist_h-a": "1.89",
+          "dist_d-a": "2.87",
+          "don_angle": "176.08",
+          "protisdon": "True",
+          "donoridx": "1146",
+          "donortype": "Nam",
+          "acceptoridx": "4212",
+          "acceptortype": "O2",
+          "ligcoo": [
+            5.458,
+            -12.285,
+            26.964
+          ],
+          "protcoo": [
+            8.308,
+            -11.984,
+            27.16
+          ],
+          "kind": "hbond",
+          "main_dist": 2.87,
+          "main_dist_field": "dist_d-a"
+        },
+        {
+          "resnr": 382,
+          "restype": "PHE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "4.00",
+          "ligcarbonidx": "4201",
+          "protcarbonidx": "1162",
+          "ligcoo": [
+            2.619,
+            -14.508,
+            30.688
+          ],
+          "protcoo": [
+            6.105,
+            -15.913,
+            32.05
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 4.0,
+          "main_dist_field": "dist"
+        },
+        {
+          "resnr": 382,
+          "restype": "PHE",
+          "reschain": "A",
+          "resnr_lig": "2",
+          "restype_lig": "919",
+          "reschain_lig": "A",
+          "dist": "3.13",
+          "ligcarbonidx": "4199",
+          "protcarbonidx": "1164",
+          "ligcoo": [
+            4.214,
+            -15.514,
+            29.221
+          ],
+          "protcoo": [
+            6.614,
+            -16.558,
+            30.938
+          ],
+          "kind": "hydrophobic",
+          "main_dist": 3.13,
+          "main_dist_field": "dist"
+        }
+      ],
+      "bs_residues_in_contact": 11,
+      "copies_in_entry": [
+        {
+          "chain": "A",
+          "position": "2",
+          "counts": {
+            "hydrophobic": 11,
+            "hbond": 5,
+            "water_bridge": 1
+          },
+          "total": 17,
+          "n_residues": 11,
+          "contacts_at_315": 2
+        },
+        {
+          "chain": "B",
+          "position": "1",
+          "counts": {
+            "hydrophobic": 9,
+            "hbond": 5
+          },
+          "total": 14,
+          "n_residues": 9,
+          "contacts_at_315": 1
+        }
+      ]
+    }
+  },
+  "shared_residues": [
+    248,
+    286,
+    299,
+    315,
+    318,
+    381,
+    382
+  ],
+  "only_wt": [
+    253,
+    256,
+    269,
+    313,
+    370
+  ],
+  "only_t315i": [
+    271,
+    293,
+    359,
+    380
+  ]
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# временные рендеры страниц, которыми проверяли вёрстку (pdftoppm)
+report/pg-*.png
+guide/g-*.png

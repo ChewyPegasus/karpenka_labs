@@ -1,0 +1,28 @@
+{
+  "source": "https://plip-tool.biotec.tu-dresden.de/plip-web/plip/help",
+  "section": "Thresholds Used for Detection Steps in PLIP",
+  "read_on": "2026-12-19",
+  "note": "Значения по умолчанию; в нашем расчёте они не менялись.",
+  "thresholds": {
+    "BS_DIST": {"value": 7.5, "unit": "A", "what": "радиус отбора атомов сайта связывания"},
+    "AROMATIC_PLANARITY": {"value": 5.0, "unit": "deg", "what": "допуск на плоскость ароматического кольца"},
+    "HYDROPH_DIST_MAX": {"value": 4.0, "unit": "A", "what": "максимум расстояния между атомами углерода для гидрофобного контакта"},
+    "HBOND_DIST_MAX": {"value": 4.1, "unit": "A", "what": "максимум расстояния донор-акцептор в водородной связи"},
+    "HBOND_DON_ANGLE_MIN": {"value": 100, "unit": "deg", "what": "минимальный угол при доноре (D-H...A)"},
+    "PISTACK_DIST_MAX": {"value": 5.5, "unit": "A", "what": "максимум расстояния между центрами колец"},
+    "PISTACK_ANG_DEV": {"value": 30, "unit": "deg", "what": "допуск по углу между плоскостями колец"},
+    "PISTACK_OFFSET_MAX": {"value": 2.0, "unit": "A", "what": "максимальное боковое смещение центров колец"},
+    "PICATION_DIST_MAX": {"value": 6.0, "unit": "A", "what": "максимум расстояния заряд - центр кольца"},
+    "SALTBRIDGE_DIST_MAX": {"value": 5.5, "unit": "A", "what": "максимум расстояния между центрами зарядов"},
+    "HALOGEN_DIST_MAX": {"value": 4.0, "unit": "A", "what": "максимум расстояния кислород - галоген"},
+    "HALOGEN_ACC_ANGLE": {"value": 120, "unit": "deg", "what": "оптимальный угол при акцепторе галогенной связи"},
+    "HALOGEN_DON_ANGLE": {"value": 165, "unit": "deg", "what": "оптимальный угол при доноре галогенной связи"},
+    "HALOGEN_ANGLE_DEV": {"value": 30, "unit": "deg", "what": "допуск по углам галогенной связи"},
+    "WATER_BRIDGE_MINDIST": {"value": 2.5, "unit": "A", "what": "минимум расстояния вода - полярный атом"},
+    "WATER_BRIDGE_MAXDIST": {"value": 4.1, "unit": "A", "what": "максимум расстояния вода - полярный атом"},
+    "WATER_BRIDGE_OMEGA_MIN": {"value": 71, "unit": "deg", "what": "минимум угла акцептор - кислород воды - водород донора"},
+    "WATER_BRIDGE_OMEGA_MAX": {"value": 140, "unit": "deg", "what": "максимум того же угла"},
+    "WATER_BRIDGE_THETA_MIN": {"value": 100, "unit": "deg", "what": "минимум угла кислород воды - донор - водород"},
+    "METAL_DIST_MAX": {"value": 3.0, "unit": "A", "what": "максимум расстояния ион металла - атом"}
+  }
+}

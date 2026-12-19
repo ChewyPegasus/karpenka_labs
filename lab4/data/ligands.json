@@ -1,0 +1,166 @@
+{
+  "api": "https://data.rcsb.org/rest/v1/core",
+  "entries": {
+    "WT": {
+      "pdb_id": "2HYY",
+      "title": "Human Abl kinase domain in complex with imatinib (STI571, Glivec)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 2.4,
+      "ligand_code": "STI",
+      "ligand_name": "imatinib",
+      "ligand_systematic_name": "4-(4-METHYL-PIPERAZIN-1-YLMETHYL)-N-[4-METHYL-3-(4-PYRIDIN-3-YL-PYRIMIDIN-2-YLAMINO)-PHENYL]-BENZAMIDE",
+      "ligand_formula": "C29 H31 N7 O",
+      "ligand_weight": 493.603,
+      "ligand_synonyms": [
+        "4-(4-METHYL-PIPERAZIN-1-YLMETHYL)-N-[4-METHYL-3-(4-PYRIDIN-3-YL-PYRIMIDIN-2-YLAMINO)-PHENYL]-BENZAMIDE",
+        "STI-571",
+        "IMATINIB",
+        "4-[(4-methylpiperazin-1-yl)methyl]-N-{4-methyl-3-[(4-pyridin-3-ylpyrimidin-2-yl)amino]phenyl}benzamide",
+        "4-[(4-methylpiperazin-1-yl)methyl]-N-[4-methyl-3-[(4-pyridin-3-ylpyrimidin-2-yl)amino]phenyl]benzamide",
+        "α-(4-methyl-1-piperazinyl)-3'-((4-(3-pyridyl)-2-pyrimidinyl)amino)-p-toluidide",
+        "Imatinib",
+        "Imatinib mesylate",
+        "Imatinibum"
+      ],
+      "related_db": [
+        {
+          "db": "DrugBank",
+          "id": "DB00619"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "XAVTOF02"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "XAVTOF03"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "XEJLUW"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "XAVTOF"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "DUNTIQ"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "XAVTOF04"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "CAPVAU"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "CAPVEY"
+        },
+        {
+          "db": "CCDC/CSD",
+          "id": "CAPVOI"
+        },
+        {
+          "db": "PubChem",
+          "id": "5291"
+        },
+        {
+          "db": "CAS",
+          "id": "152459-95-5"
+        },
+        {
+          "db": "ChEBI",
+          "id": "CHEBI:45783"
+        },
+        {
+          "db": "ChEMBL",
+          "id": "CHEMBL941"
+        },
+        {
+          "db": "Pharos",
+          "id": "CHEMBL941"
+        }
+      ],
+      "chain_used": "A",
+      "ligand_entities_in_entry": [
+        {
+          "entity_id": "2",
+          "comp_id": "STI",
+          "name": "4-(4-METHYL-PIPERAZIN-1-YLMETHYL)-N-[4-METHYL-3-(4-PYRIDIN-3-YL-PYRIMIDIN-2-YLAMINO)-PHENYL]-BENZAMIDE",
+          "auth_asym_ids": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "copies": 4
+        }
+      ],
+      "ligand_atoms_in_chain_file": 37,
+      "local_file": "D:\\uni\\karpenka_labs\\lab2\\structures\\WT_complex.pdb"
+    },
+    "T315I": {
+      "pdb_id": "3QRJ",
+      "title": "The crystal structure of human abl1 kinase domain T315I mutant in complex with DCC-2036",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.82,
+      "ligand_code": "919",
+      "ligand_name": "rebastinib",
+      "ligand_systematic_name": "4-[4-({[3-tert-butyl-1-(quinolin-6-yl)-1H-pyrazol-5-yl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
+      "ligand_formula": "C30 H28 F N7 O3",
+      "ligand_weight": 553.587,
+      "ligand_synonyms": [
+        "4-[4-({[3-tert-butyl-1-(quinolin-6-yl)-1H-pyrazol-5-yl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
+        "DCC-2036",
+        "4-[4-({[3-tert-butyl-1-(quinolin-6-yl)-1H-pyrazol-5-yl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
+        "4-[4-[(5-tert-butyl-2-quinolin-6-yl-pyrazol-3-yl)carbamoylamino]-3-fluoro-phenoxy]-N-methyl-pyridine-2-carboxamide",
+        "Rebastinib tosylate",
+        "Rebastinib"
+      ],
+      "related_db": [
+        {
+          "db": "DrugBank",
+          "id": "DB13005"
+        },
+        {
+          "db": "PubChem",
+          "id": "25066467"
+        },
+        {
+          "db": "CAS",
+          "id": "1020172-07-9"
+        },
+        {
+          "db": "ChEBI",
+          "id": "CHEBI:62166"
+        },
+        {
+          "db": "ChEMBL",
+          "id": "CHEMBL1738757"
+        },
+        {
+          "db": "Pharos",
+          "id": "CHEMBL1738757"
+        }
+      ],
+      "chain_used": "A",
+      "ligand_entities_in_entry": [
+        {
+          "entity_id": "2",
+          "comp_id": "919",
+          "name": "4-[4-({[3-tert-butyl-1-(quinolin-6-yl)-1H-pyrazol-5-yl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
+          "auth_asym_ids": [
+            "A",
+            "B"
+          ],
+          "copies": 2
+        }
+      ],
+      "ligand_atoms_in_chain_file": 41,
+      "local_file": "D:\\uni\\karpenka_labs\\lab2\\structures\\T315I_complex.pdb"
+    }
+  }
+}
